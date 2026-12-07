@@ -1,0 +1,303 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f7f1e8;
+    color: #242321;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 6%;
+    background: #242321;
+    color: #fffdfa;
+}
+
+.brand {
+    color: inherit;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.burger {
+    display: none;
+    color: inherit;
+    font-size: 1.5rem;
+}
+
+nav ul {
+    display: flex;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    padding: 10px 14px;
+    color: inherit;
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+nav a:hover,
+nav a:focus,
+nav .active a {
+    background: #f7f1e8;
+    color: #242321;
+}
+
+main {
+    min-height: 60vh;
+}
+
+.hero {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 420px;
+    padding: 50px 48% 50px 8%;
+    background: #f7f1e8;
+}
+
+.page-heading {
+    padding: 50px 8%;
+}
+
+.hero-art {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 40%;
+    height: 100%;
+    background: #725a47;
+}
+
+.eyebrow {
+    color: #725a47;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.hero h1, .page-heading h1 {
+    margin: 0;
+    font-size: 3.5rem;
+    line-height: 1;
+}
+
+.hero p {
+    max-width: 600px;
+}
+
+.hero .btn {
+    align-self: flex-start;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 16px;
+    border: 0;
+    background: #242321;
+    color: #fffdfa;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.btn:hover, .btn:focus {
+    background: #cf6751;
+}
+
+.content-section {
+    padding: 50px 7%;
+}
+
+.content-section h2 {
+    margin-top: 0;
+    font-size: 2rem;
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card, .person, .mission-card {
+    padding: 20px;
+    background: #fffdfa;
+    border: 1px solid #d7d4ce;
+}
+
+.card h3, .person h2, .mission-card h2 {
+    font-size: 1.3rem;
+}
+
+.sdg-number {
+    display: inline-block;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #242321;
+    color: #fffdfa;
+    line-height: 48px;
+    text-align: center;
+}
+
+.page-heading {
+    min-height: 250px;
+    background: #242321;
+    color: #fffdfa;
+}
+
+.page-heading .eyebrow {
+    color: #d7d4ce;
+}
+
+.team-grid,
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.person h2,
+.mission-card h2 {
+    margin: 8px 0;
+}
+
+.role {
+    color: #725a47;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.mission-card {
+    border-top: 8px solid #725a47;
+}
+
+.mission-card ul {
+    padding-left: 20px;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 30px;
+    padding: 50px 7%;
+}
+
+.contact-details {
+    padding: 24px;
+    background: #242321;
+    color: #fffdfa;
+}
+
+.contact-details a,
+footer a {
+    color: #c79a3b;
+}
+
+form {
+    display: grid;
+    gap: 16px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #725a47;
+    font: inherit;
+}
+
+textarea {
+    min-height: 140px;
+}
+
+.confirmMessage {
+    margin: 0;
+    color: #725a47;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 24px 6%;
+    background: #242321;
+    color: #fffdfa;
+}
+
+@media (max-width: 700px) {
+    header {
+        position: relative;
+    }
+
+    .burger {
+        display: block;
+    }
+
+    nav {
+        position: absolute;
+        top: 60px;
+        right: 6%;
+        z-index: 1;
+    }
+
+    nav ul {
+        display: none;
+        min-width: 180px;
+        padding: 8px;
+        background: #242321;
+    }
+
+    nav ul.showNav {
+        display: block;
+    }
+
+    .cards, .team-grid, .mission-grid, .contact-layout{
+        grid-template-columns: 1fr;
+    }
+
+    .hero-art {
+        position: static;
+        width: 100%;
+        height: 180px;
+    }
+
+    .hero {
+        min-height: 0;
+        padding: 30px 8%;
+    }
+
+    .hero h1, .page-heading h1 {
+        font-size: 2.5rem;
+    }
+
+    footer {
+        display: block;
+    }
+}
