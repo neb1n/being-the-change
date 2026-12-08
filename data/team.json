@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Nebin Babu",
+    "role": "Project Lead / Backend",
+    "bio": "Keeping an objective view of the entire project.",
+    "responsibility": "Developed the backend alongside Vinushan."
+  },
+  {
+    "name": "Ferdus Siamak",
+    "role": "Frontend / Research",
+    "bio": "Making the website accessible and user friendly.",
+    "responsibility": "Paired with Mehmet & Vinushan to develop the frontend and research SDGs."
+  },
+  {
+    "name": "Vinushan",
+    "role": "Backend / Research",
+    "bio": "Creating the backend infrastructure.",
+    "responsibility": "Made work alongside Nebin to develop the backend and research SDGs."
+  },
+  {
+    "name": "Mehmet",
+    "role": "Frontend / Research",
+    "bio": "Making sure that project structure is sound and css continues to be well-structured.",
+    "responsibility": "Paired with Ferdus & Vinushan to develop the frontend and research SDGs."
+  }
+]

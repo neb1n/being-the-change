@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "name": "No Poverty",
+    "summary": "In 2026, around 811 million people live in extreme poverty on less than three dollars a day. Progress has slowed in recent years, and poverty is most concentrated in Sub-Saharan Africa and conflict-affected areas.",
+    "mission": "End Poverty",
+    "actions": [
+      "Mark 17 October, the International Day for the Eradication of Poverty",
+      "Listen to people who have lived through poverty",
+      "Urge leaders to back job creation and investment in infrastructure, education and health",
+      "Volunteer with or donate to transparent organisations that help people find work and housing"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Gender Equality",
+    "summary": "Women and girls still have fewer rights, power and safety than men and boys. Nearly 1 in 3 women have experienced violence, and women hold only 27.4% of parliamentary seats worldwide.",
+    "mission": "Advance Equality",
+    "actions": [
+      "Share care and household chores equally at home",
+      "Speak up or seek help if you witness harassment",
+      "Use your vote and contact representatives who support gender equality",
+      "Join a HeForShe group on International Women's Day, 8 March",
+      "Support women's organisations that are facing funding cuts"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Clean Water and Sanitation",
+    "summary": "In 2024, 2.1 billion people lacked safely managed drinking water and 3.4 billion lacked safely managed sanitation. Progress is being made, but not fast enough to reach safe water for everyone by 2030.",
+    "mission": "Protect Water",
+    "actions": [
+      "Share what you have learned on World Toilet Day, 19 November",
+      "Run talks or sessions in workplaces, schools and local groups",
+      "Urge governments and businesses to fund clean toilets and water in schools and clinics",
+      "Volunteer with community sanitation projects"
+    ]
+  }
+]
