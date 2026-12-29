@@ -2,6 +2,8 @@
   {
     "id": 1,
     "name": "No Poverty",
+    "image": "assets/nopov.jpg",
+    "image2" : "assets/nopoverty.png",
     "summary": "In 2026, around 811 million people live in extreme poverty on less than three dollars a day. Progress has slowed in recent years, and poverty is most concentrated in Sub-Saharan Africa and conflict-affected areas.",
     "mission": "End Poverty",
     "actions": [
@@ -9,11 +11,26 @@
       "Listen to people who have lived through poverty",
       "Urge leaders to back job creation and investment in infrastructure, education and health",
       "Volunteer with or donate to transparent organisations that help people find work and housing"
+    ],
+    "details": [
+      "Around 811 million people, roughly 10 percent of the world's population, are living in extreme poverty in 2026, on less than three dollars per day.",
+      "The number of people in extreme poverty was about 2.3 billion in 1990. Progress has slowed significantly over the past ten years.",
+      "Extreme poverty is increasingly concentrated in Sub-Saharan Africa and in areas affected by conflict or fragility.",
+      "Multidimensional poverty, meaning several hardships at once such as hunger, no electricity, no education or no safe drinking water, affects about 1.2 billion people.",
+      "Official development assistance, which is vital for the world's poorest nations, fell by a record 23 percent in 2025."
+    ],
+    "sources": [
+      { "title": "International Day for the Eradication of Poverty", "url": "https://www.un.org/pt/node/102932" },
+      { "title": "Safe homes placed at the centre of global poverty eradication efforts", "url": "https://www.developmentaid.org/news-stream/post/211480/safe-homes-placed-at-the-center-of-global-poverty-eradication-efforts" },
+      { "title": "World Bank Group: Poverty", "url": "https://www.worldbank.org/ext/en/topic/poverty" },
+      { "title": "SDG Report 2026: Key Messages", "url": "https://unstats.un.org/sdgs/files/report/2026/SDGs_Report_Key_Messages_2026.pdf" }
     ]
   },
   {
     "id": 2,
     "name": "Gender Equality",
+    "image": "assets/gequality.png",
+    "image2": "assets/geq.jpg",
     "summary": "Women and girls still have fewer rights, power and safety than men and boys. Nearly 1 in 3 women have experienced violence, and women hold only 27.4% of parliamentary seats worldwide.",
     "mission": "Advance Equality",
     "actions": [
@@ -22,11 +39,31 @@
       "Use your vote and contact representatives who support gender equality",
       "Join a HeForShe group on International Women's Day, 8 March",
       "Support women's organisations that are facing funding cuts"
+    ],
+    "details": [
+      "At current rates it would take 171 years to reach gender equality, and as of 2026 the UN has no goal on track for 2030.",
+      "Nearly 1 in 3 women (840 million) have experienced violence or sexual violence in their lifetime.",
+      "Women have only 64 percent of the legal rights men have, and no country has complete gender equality.",
+      "Women and girls spend 2.5 times as much time as men on housework and care, and up to 4.9 times as much in North Africa and West Asia.",
+      "Six in seven countries are led by men, and women hold 27.4 percent of parliamentary seats worldwide."
+    ],
+    "sources": [
+      { "title": "The Gender Snapshot 2026", "url": "https://unstats.un.org/sdgs/gender-snapshot/2026/GenderSnapshot2026.pdf" },
+      { "title": "UNICEF: Over 230 million girls and women alive today have been subjected to FGM", "url": "https://www.unicef.org/press-releases/over-230-million-girls-and-women-alive-today-have-been-subjected-female-genital" },
+      { "title": "UNICEF: What is female genital mutilation", "url": "https://www.unicef.org/stories/female-genital-mutilation" },
+      { "title": "UN: Gender equality off track", "url": "https://www.un.org/en/node/248229" },
+      { "title": "UN Women: 10 ways you can help end violence against women", "url": "https://www.unwomen.org/en/articles/explainer/take-action-10-ways-you-can-help-end-violence-against-women" },
+      { "title": "UN DESA: What you can do right now for feminism", "url": "https://social.desa.un.org/sdn/make-2025-count-for-feminism-what-you-can-do-right-now" },
+      { "title": "UNICEF data: FGM", "url": "https://data.unicef.org/topic/child-protection/female-genital-mutilation/" },
+      { "title": "UN Women: Twelve small actions with big impact", "url": "https://www.unwomen.org/en/articles/explainer/twelve-small-actions-with-big-impact-for-generation-equality" },
+      { "title": "HeForShe", "url": "https://asiapacific.unwomen.org/en/get-involved/heforshe" }
     ]
   },
   {
     "id": 3,
     "name": "Clean Water and Sanitation",
+    "image": "assets/water.jpg",
+    "image2": "assets/watersanitation.jpg",
     "summary": "In 2024, 2.1 billion people lacked safely managed drinking water and 3.4 billion lacked safely managed sanitation. Progress is being made, but not fast enough to reach safe water for everyone by 2030.",
     "mission": "Protect Water",
     "actions": [
@@ -34,6 +71,17 @@
       "Run talks or sessions in workplaces, schools and local groups",
       "Urge governments and businesses to fund clean toilets and water in schools and clinics",
       "Volunteer with community sanitation projects"
+    ],
+    "details": [
+      "In 2024, one in four people (2.1 billion) did not have safely managed drinking water.",
+      "3.4 billion people did not have safely managed sanitation, and 354 million still went to the toilet in the open.",
+      "1.7 billion people could not clean their hands at home, and 611 million had no handwashing facilities at all.",
+      "In fragile and conflict-affected areas, safely managed water coverage is 38 percent lower than elsewhere.",
+      "If current trends continue, 406 million children at school will still have no basic handwashing facilities by 2030."
+    ],
+    "sources": [
+      { "title": "UN World Toilet Day", "url": "https://www.un.org/en/node/105701" },
+      { "title": "Global Citizen: World Toilet Day", "url": "https://www.globalcitizen.org/en/content/world-toilet-day-sanitation-water-poop/" }
     ]
   }
 ]

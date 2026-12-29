@@ -29,12 +29,14 @@ if (signupForm) {
       .then(function (response) {
         return response.json();
       })
+
       .then(function (result) {
         document.getElementById("form-message").textContent = result.message;
         if (result.success) {
           signupForm.reset();
         }
       })
+      
       .catch(function () {
         document.getElementById("form-message").textContent =
           "Sorry, something went wrong. Please try again.";
@@ -51,6 +53,7 @@ if (sdgCards) {
     .then((sdgs) => {
       sdgCards.innerHTML = sdgs.map((sdg) => `
         <article class="card">
+          <img src="${sdg.image}">
           <h3>${sdg.name}</h3>
           <p>${sdg.summary}</p>
         </article>
@@ -58,6 +61,7 @@ if (sdgCards) {
     });
 }
 
+// Missions page
 const missionCards = document.getElementById("mission-cards");
 
 if (missionCards) {
@@ -66,8 +70,15 @@ if (missionCards) {
     .then((sdgs) => {
       missionCards.innerHTML = sdgs.map((sdg) => `
         <article class="mission-card">
+          <img src="${sdg.image2}">
           <h2>${sdg.mission}</h2>
           <p>${sdg.summary}</p>
+          <h3>What you can do</h3>
+          <ul>${sdg.actions.map((action) => `<li>${action}</li>`).join("")}</ul>
+          <h3>Key facts</h3>
+          ${sdg.details.map((detail) => `<p>${detail}</p>`).join("")}
+          <h3>Sources</h3>
+          <ul>${sdg.sources.map((source) => `<li><a href="${source.url}">${source.title}</a></li>`).join("")}</ul>
         </article>
       `).join("");
     });

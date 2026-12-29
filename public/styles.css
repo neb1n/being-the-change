@@ -40,6 +40,7 @@ nav ul {
     padding: 0;
     list-style: none;
 }
+
 nav a {
     display: block;
     padding: 10px 14px;
@@ -71,27 +72,8 @@ main {
     background: #f7f1e8;
 }
 
-.page-heading {
-    padding: 50px 8%;
-}
-
-.hero-art {
-    position: absolute;
-    top: 0;
-    right: 0;
-    width: 40%;
-    height: 100%;
-    background: #725a47;
-}
-
-.eyebrow {
-    color: #725a47;
-    font-size: 0.8rem;
-    font-weight: bold;
-    text-transform: uppercase;
-}
-
-.hero h1, .page-heading h1 {
+.hero h1,
+.page-heading h1 {
     margin: 0;
     font-size: 3.5rem;
     line-height: 1;
@@ -103,6 +85,33 @@ main {
 
 .hero .btn {
     align-self: flex-start;
+}
+
+.hero-art {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 40%;
+    height: 100%;
+    background: #725a47;
+}
+
+.page-heading {
+    min-height: 250px;
+    padding: 50px 8%;
+    background: #242321;
+    color: #fffdfa;
+}
+
+.page-heading .eyebrow {
+    color: #d7d4ce;
+}
+
+.eyebrow {
+    color: #725a47;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
 }
 
 .btn {
@@ -118,7 +127,8 @@ main {
     cursor: pointer;
 }
 
-.btn:hover, .btn:focus {
+.btn:hover,
+.btn:focus {
     background: #cf6751;
 }
 
@@ -131,20 +141,57 @@ main {
     font-size: 2rem;
 }
 
-.cards{
+/* Home page: SDG cards stacked full width */
+.cards {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 1fr;
     gap: 20px;
 }
 
-.card, .person, .mission-card {
+/* Missions page: cards stacked full width */
+.mission-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* Team page: two columns */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card img,
+.mission-card img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: fill;
+    margin-bottom: 12px;
+}
+
+.card,
+.person,
+.mission-card {
     padding: 20px;
     background: #fffdfa;
     border: 1px solid #d7d4ce;
 }
 
-.card h3, .person h2, .mission-card h2 {
+.card h3,
+.person h2,
+.mission-card h2 {
     font-size: 1.3rem;
+}
+
+.person h2,
+.mission-card h2 {
+    margin: 8px 0;
+}
+
+.mission-card {
+    border-top: 8px solid #725a47;
 }
 
 .sdg-number {
@@ -158,36 +205,11 @@ main {
     text-align: center;
 }
 
-.page-heading {
-    min-height: 250px;
-    background: #242321;
-    color: #fffdfa;
-}
-
-.team-grid, .mission-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-}
-
-.person h2,
-.mission-card h2 {
-    margin: 8px 0;
-}
-
 .role {
     color: #725a47;
     font-size: 0.8rem;
     font-weight: bold;
     text-transform: uppercase;
-}
-
-.mission-card {
-    border-top: 8px solid #725a47;
-}
-
-.mission-card ul {
-    padding-left: 20px;
 }
 
 .contact-layout {
@@ -272,8 +294,14 @@ footer {
         display: block;
     }
 
-    .cards, .team-grid, .mission-grid, .contact-layout{
+    .team-grid,
+    .contact-layout {
         grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 0;
+        padding: 30px 8%;
     }
 
     .hero-art {
@@ -282,12 +310,8 @@ footer {
         height: 180px;
     }
 
-    .hero {
-        min-height: 0;
-        padding: 30px 8%;
-    }
-
-    .hero h1, .page-heading h1 {
+    .hero h1,
+    .page-heading h1 {
         font-size: 2.5rem;
     }
 
